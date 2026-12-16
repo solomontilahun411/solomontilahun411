@@ -1,13 +1,12 @@
 
 <!-- Solomon Tilahun | GitHub Profile README -->
 
+
 <div align="center">
 
 # Hi 👋, I'm Solomon Tilahun
 
 ### Full-Stack Developer | Software Engineering Student
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=20F5C5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Django;Building+Real-World+Projects;Exploring+AI+%26+Automation" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=20F5C5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Django;Building+Real-World+Projects;Exploring+AI+%26+Automation" />
 
@@ -18,6 +17,7 @@
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sol21mariam)
 
 </div>
+
 
 ---
 
