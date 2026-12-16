@@ -73,10 +73,24 @@ A weather application that provides weather information through a user-friendly 
 
 - 🛠️ Technologies: JavaScript, React
 
-### 💬 [Social Media App](https://github.com/solomontilahun411/social-media-app)
-A social media application with user interaction and real-time communication features.
+### 🌐 [SocialSphere AI — Social Media Platform](https://github.com/solomontilahun411/social-media-app)
 
-- 🛠️ Technologies: TypeScript, React
+A next-generation AI-powered social media platform combining social networking, multimedia sharing, real-time messaging, and intelligent AI features in one ecosystem.
+
+**Key Features:**
+- 📰 Social feed with posts, reactions, comments, and bookmarks.
+- 💬 Real-time direct messaging and group chats using WebSockets.
+- 📸 24-hour stories and short video reels.
+- 🤖 AI-powered caption generation, smart hashtags, and content moderation.
+- 👥 Communities, groups, and broadcast channels.
+- 🌙 Responsive dark and light themes.
+
+**Tech Stack:**
+- Frontend: Next.js 14, TypeScript, Tailwind CSS, Framer Motion.
+- Backend: Django, Django REST Framework, Django Channels.
+- Database: PostgreSQL / SQLite.
+- Authentication: SimpleJWT.
+- Communication: WebSockets.
 
 ### 🏥 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
 A university management system designed to organize student and academic information.
