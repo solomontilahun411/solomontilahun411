@@ -9,6 +9,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=20F5C5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Django;Building+Real-World+Projects;Exploring+AI+%26+Automation" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=20F5C5&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;React+%7C+Node.js+%7C+Django;Building+Real-World+Projects;Exploring+AI+%26+Automation" />
+
 📍 Kombolcha, Ethiopia
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-20F5C5?style=for-the-badge&logo=vercel&logoColor=black)](https://solomon-portifolio.vercel.app)
