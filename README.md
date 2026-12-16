@@ -63,11 +63,27 @@ A bilingual AI-powered education platform designed to support Ethiopian universi
 - 📚 Goal: Make quality education more accessible
 - 🛠️ Technologies: TypeScript, React, AI
 
-### 🌐 [Personal Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
-A personal portfolio showcasing my skills, projects, and professional journey.
+### 🌐 [Solomon Tilahun — Developer Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
 
-- 🛠️ Technologies: TypeScript, React
+A modern, responsive developer portfolio built to showcase my technical skills, software projects, education, and professional journey as a Full-Stack Developer.
 
+**Key Features:**
+- 🎨 Modern dark and light themes.
+- 📱 Responsive design for desktop and mobile.
+- ✨ Smooth animations and interactive UI.
+- 🔍 Filterable project showcase.
+- 📄 Downloadable CV and printable resume.
+- 📬 Contact form with validation.
+- 🚀 Deployed on Vercel.
+
+**Tech Stack:**
+- Framework: Next.js (App Router)
+- Language: TypeScript
+- Styling: Tailwind CSS
+- Animations: Framer Motion
+- Forms: React Hook Form
+- Validation: Zod
+- Icons: Lucide React
 ### 🌦️ [Weather App](https://github.com/solomontilahun411/weather-app)
 A weather application that provides weather information through a user-friendly interface.
 
