@@ -55,25 +55,33 @@
 
 ## 🚀 Featured Projects
 
-- 🌐 [Personal Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
-### 🎓 EduTech Ethiopia
-A bilingual AI-powered education platform designed to support
-Ethiopian university students through accessible digital learning.
+### 🎓 [EduTech Ethiopia](https://github.com/solomontilahun411/edutech-ethiopia)
+A bilingual AI-powered education platform designed to support Ethiopian university students through accessible digital learning.
 
 - 🌍 Languages: Amharic & English
 - 🤖 Focus: AI-powered learning and education
 - 📚 Goal: Make quality education more accessible
-- 💻 Repository: [View Project](https://github.com/solomontilahun411/edutech-ethiopia)
+- 🛠️ Technologies: TypeScript, React, AI
 
-**Technologies:** TypeScript, React, AI
-- 🌦️ [Weather App](https://github.com/solomontilahun411/weather-app)
-- 💬 [Social Media App](https://github.com/solomontilahun411/social-media-app)
-- 🏥 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
+### 🌐 [Personal Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
+A personal portfolio showcasing my skills, projects, and professional journey.
 
----
+- 🛠️ Technologies: TypeScript, React
 
+### 🌦️ [Weather App](https://github.com/solomontilahun411/weather-app)
+A weather application that provides weather information through a user-friendly interface.
 
----
+- 🛠️ Technologies: JavaScript, React
+
+### 💬 [Social Media App](https://github.com/solomontilahun411/social-media-app)
+A social media application with user interaction and real-time communication features.
+
+- 🛠️ Technologies: TypeScript, React
+
+### 🏥 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
+A university management system designed to organize student and academic information.
+
+- 🛠️ Technologies: React, Django, Python
 
 ## 📊 GitHub Statistics
 
