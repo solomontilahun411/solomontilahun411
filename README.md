@@ -56,7 +56,16 @@
 ## 🚀 Featured Projects
 
 - 🌐 [Personal Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
-- 🎓 [EduTech Ethiopia](https://github.com/solomontilahun411/edutech-ethiopia)
+### 🎓 EduTech Ethiopia
+A bilingual AI-powered education platform designed to support
+Ethiopian university students through accessible digital learning.
+
+- 🌍 Languages: Amharic & English
+- 🤖 Focus: AI-powered learning and education
+- 📚 Goal: Make quality education more accessible
+- 💻 Repository: [View Project](https://github.com/solomontilahun411/edutech-ethiopia)
+
+**Technologies:** TypeScript, React, AI
 - 🌦️ [Weather App](https://github.com/solomontilahun411/weather-app)
 - 💬 [Social Media App](https://github.com/solomontilahun411/social-media-app)
 - 🏥 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
