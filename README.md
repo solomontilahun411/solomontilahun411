@@ -62,6 +62,7 @@ A bilingual AI-powered education platform designed to support Ethiopian universi
 - 🤖 Focus: AI-powered learning and education
 - 📚 Goal: Make quality education more accessible
 - 🛠️ Technologies: TypeScript, React, AI
+  
 
 ### 🌐 [Solomon Tilahun — Developer Portfolio](https://github.com/solomontilahun411/solomon-portifolio)
 
@@ -84,10 +85,26 @@ A modern, responsive developer portfolio built to showcase my technical skills, 
 - Forms: React Hook Form
 - Validation: Zod
 - Icons: Lucide React
+  
+  
 ### 🌦️ [Weather App](https://github.com/solomontilahun411/weather-app)
-A weather application that provides weather information through a user-friendly interface.
 
-- 🛠️ Technologies: JavaScript, React
+A responsive weather application built with React that retrieves weather information using the OpenWeatherMap API.
+
+**Project Highlights:**
+- 🌍 Weather information for searched cities.
+- 🌡️ Real-time weather data from an external API.
+- 📱 Responsive user interface.
+- ⚡ Dynamic data fetching and display.
+- 📍 Weather application with a focus on locations such as Kombolcha.
+
+**Tech Stack:**
+- Frontend: React.js
+- Build Tool: Vite
+- Language: JavaScript
+- API: OpenWeatherMap
+- Deployment: Vercel
+  
 
 ### 🌐 [SocialSphere AI — Social Media Platform](https://github.com/solomontilahun411/social-media-app)
 
@@ -107,6 +124,7 @@ A next-generation AI-powered social media platform combining social networking, 
 - Database: PostgreSQL / SQLite.
 - Authentication: SimpleJWT.
 - Communication: WebSockets.
+
 
 ### 🏫 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
 
