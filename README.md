@@ -92,10 +92,23 @@ A next-generation AI-powered social media platform combining social networking, 
 - Authentication: SimpleJWT.
 - Communication: WebSockets.
 
-### 🏥 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
-A university management system designed to organize student and academic information.
+### 🏫 [University Student Management System](https://github.com/solomontilahun411/university-student-management-system)
 
-- 🛠️ Technologies: React, Django, Python
+A full-stack university management application designed to organize academic information and streamline student and teacher management.
+
+**Core Modules:**
+- 🎓 Student Management
+- 👨‍🏫 Teacher Management
+- 🏢 Department Management
+- 📚 Course Management
+- 📝 Student Enrollment
+- 🔐 User Accounts and Authentication
+
+**Tech Stack:**
+- Frontend: React, JavaScript
+- Backend: Python, Django
+- Database: SQLite
+- Architecture: Full-Stack Web Application
 
 ## 📊 GitHub Statistics
 
